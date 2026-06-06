@@ -1,0 +1,17 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# IDE / CubeMX generated metadata (optional — keep if you want IDE settings in repo)
+.settings/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated map / HTML output (can be regenerated)
+asset_map.html
+
+# Windows
+Thumbs.db
+Desktop.ini
